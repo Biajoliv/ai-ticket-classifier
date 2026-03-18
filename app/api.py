@@ -12,9 +12,9 @@ class TicketRequest(BaseModel):
     categoria: str
     tempo: int
 
-# ===============================
-# ENDPOINT POST (CORRETO)
-# ===============================
+# ========================================================
+# ENDPOINT POST /prever - recebe dados e retorna prioridade
+# ========================================================
 
 @app.post("/prever")
 def prever(dados: TicketRequest):
