@@ -1,0 +1,21 @@
+'''
+Biblioteca Pandas:
+
+
+Modelo de árvores de decisão:
+sklearn.tree
+
+biblioteca:  joblib é uma ferramenta que ajuda o computador a lembrar 
+coisas e usar várias tarefas ao mesmo tempo.
+
+joblib guarda (salva) um objeto do Python (como um modelo treinado) 
+num arquivo e depois recupera (carrega) rapidinho.
+É tipo guardar um desenho no caderno para não ter que refazer sempre.
+Também permite fazer várias tarefas paralelas: 
+“fazer 3 coisas ao mesmo tempo” em vez de uma por vez.
+Usada muito em Machine Learning para não treinar de novo e para acelerar cálculos repetidos.
+Resumo: joblib ajuda a economizar tempo no computador, 
+gravando o que está pronto e usando vários “trabalhadores” juntos.
+
+
+'''
